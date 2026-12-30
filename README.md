@@ -1,6 +1,6 @@
 <div align="center">
 
-<picture><source media="(max-width: 600px)" srcset="assets/hero-phone.svg"><img src="assets/hero.svg" width="100%" alt="Wael Hammali. Software engineering student at ENIT. AI agents, cybersecurity and computer vision. Open to research internships."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/hero-phone.svg"><img src="assets/hero.svg" width="100%" alt="Wael Hammali. Software engineering student at ENIT. AI agents, cybersecurity and computer vision. Open to PhD and research positions."></picture>
 
 <br>
 
@@ -10,7 +10,7 @@
 <a href="mailto:wael.hammali@etudiant-enit.utm.tn"><img src="https://img.shields.io/badge/Email-0b62a8?style=for-the-badge" alt="Email"></a>
 
 I build AI agents for security, computer vision systems and tools that turn network diagrams into cloud infrastructure.<br>
-<b>Open to research internships and graduate research collaborations</b>, including Mitacs-style programs.
+<b>Applying for PhD and research master positions</b>, and open to research internships. Engineering degree expected in 2027.
 
 </div>
 
@@ -18,21 +18,27 @@ I build AI agents for security, computer vision systems and tools that turn netw
 
 <h3><img src="assets/h-research.svg" width="100%" alt="Research"></h3>
 
-> **How can autonomous, multi-agent AI be applied to security and communication systems that work reliably in the real world?**
+> **Can every result be traced back to evidence and survive honest evaluation?**
 
-- **Security:** LangGraph agents that plan, validate and rank findings with a persistent memory, the reasoning behind IntelForge and VoidHawk
-- **Computer vision:** I led the jersey number recognition module for augmented reality in soccer at TAIS NextGen (SympactAI, second edition)
-- **Network to cloud:** a multimodal pipeline from network diagrams to Terraform and Ansible, at the RISC Lab, ENIT
+I want to build AI systems that people can trust, from language models and agents to models trained on scarce or unreliable data.
 
-**Publication:** *Multimodal AI Approach to Converting Network Diagrams into Cloud Infrastructure*, co-author, accepted at **IEEE AIDIST 2026**.
+| Topic | What I found |
+|:--|:--|
+| **Grounded language models** | Hybrid retrieval cut hallucinations from 9.5% to **5.0%** and raised the pass rate from 85.0% to **92.5%** on 40 prompts |
+| **Computer vision** | YOLOv8 reads network diagrams with **0.989** mAP@0.5, and 94.6% of the links are recovered |
+| **Federated learning** | Found **9 of 9** hospitals with bad data and raised accuracy from 64.7% to **71.7%** |
+| **Biomedical signals** | Detected **88 of 93** absence seizures in EEG, with an event F1 of 0.901 |
+| **AI agents for security** | Six agents check each other's work, and reports cite only confirmed findings |
 
-**Working on now:** federated learning and autonomous systems, better retrieval for Network-to-Cloud, and DarkIntel as one end-to-end security testing pipeline.
+**Publication:** *From Network Diagrams to Deployable Cloud Infrastructure: A Multimodal AI-Based Approach*, D. Barhoumi, **W. Hammali**. Supervised by W. Mefteh, RISC Laboratory, ENIT. Accepted and presented at **IEEE AIDIST 2026**.
+
+**Next:** grounded, verifiable AI agents, and robust learning from decentralized or scarce data.
 
 <br>
 
 <h3><img src="assets/h-stack.svg" width="100%" alt="Skills"></h3>
 
-<picture><source media="(max-width: 600px)" srcset="assets/skills-phone.svg"><img src="assets/skills.svg" width="100%" alt="AI and machine learning: LangGraph, LangChain, RAG, PyTorch, YOLOv8, OpenCV, ChromaDB, Sentence-Transformers, Federated Learning, Groq, Ollama. Security: Penetration Testing, OSINT, Metasploit, Burp Suite, Wireshark, Nmap. Cloud and automation: AWS, Terraform, Ansible, Docker, Kubernetes, Linux, Bash. Development and data: Python, C#, Node.js, SQL, MongoDB, SQLite, Git."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/skills-phone.svg"><img src="assets/skills.svg" width="100%" alt="AI agents and LLMs: LangGraph, LangChain, Multi-agent systems, RAG, FAISS, BM25, ChromaDB, Sentence-Transformers, Groq, Ollama, LLM evaluation. Learning and vision: PyTorch, scikit-learn, Federated Learning, YOLOv8, OpenCV, PaddleOCR, Real-ESRGAN, Signal processing. Security: Penetration Testing, Active Directory, OSINT, Nmap, Burp Suite, Metasploit, Wireshark, Cryptography, CVSS 3.1. Cloud and data: AWS, Terraform, Ansible, Docker, Kubernetes, Linux, Hadoop, Spark, Hive, Kafka, SQL, MongoDB. Programming: Python, C, C++, Java, C#, TypeScript, Node.js, Bash, REST APIs, Git. AI-assisted coding: Claude Code, Agentic workflows, Structured skills, Prompt engineering."></picture>
 
 <br>
 
@@ -65,7 +71,7 @@ Automated reconnaissance: passive OSINT and Nmap scans, turned by a chain of LLM
 <a href="https://github.com/WaelHammali/Advanced-RAG-System-translation-from-TopoTocloud"><img src="assets/p-cloud.svg" width="100%" alt="Network-to-Cloud Translation"></a>
 
 <b><a href="https://github.com/WaelHammali/Advanced-RAG-System-translation-from-TopoTocloud">Network-to-Cloud Translation</a></b><br>
-Reads a network diagram with YOLOv8, then uses RAG to generate Terraform and Ansible. The related paper was accepted at IEEE AIDIST 2026.<br><br>
+Reads a network diagram with YOLOv8, OCR and OpenCV, then uses hybrid RAG to write Terraform and Ansible. Presented at IEEE AIDIST 2026.<br><br>
 <code>Python · YOLOv8 · RAG · Terraform · Ansible</code>
 
 </td>
@@ -85,7 +91,7 @@ Finds hospitals with bad data without seeing their patients. It caught all 9 fau
 <a href="https://github.com/WaelHammali/EEG-Absence-Detector"><img src="assets/p-eeg.svg" width="100%" alt="EEG Absence Detector"></a>
 
 <b><a href="https://github.com/WaelHammali/EEG-Absence-Detector">EEG Absence Detector</a></b><br>
-Detects absence seizures in multichannel EEG with signal processing and machine learning, and shows the results in a dashboard.<br><br>
+Compares 32 classical models with two neural networks on 8.7 hours of 19-channel EEG, and shows the results in a dashboard.<br><br>
 <code>Python · Scikit-learn · SciPy · Dash</code>
 
 </td>
@@ -150,7 +156,9 @@ A CRM split into four Dapr services on Kubernetes, each API with its own databas
 
 <h3><img src="assets/h-community.svg" width="100%" alt="Education and community"></h3>
 
-- **Engineering degree in Software Engineering**, ENIT, 2024 to 2027
+- **Engineering degree in Software Engineering**, ENIT, 2024 to 2027 (expected)
+- **Preparatory cycle in Physics and Technology**, IPEIM Monastir, 2021 to 2023, High Honors, national rank 78
+- **CyberHorizon hackathon:** winning team, Securinets FST, 2025
 - **Securinets ENIT:** cybersecurity club, CTF competitions and workshops, and HackTheBox player
 - **G2FOSS:** Golden Member and event organizer of the *League of Coders* programming competition
 - **FabLab ENIT:** organizing member, co-organized the *Aero-Fab* robotics competition
