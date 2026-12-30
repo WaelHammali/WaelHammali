@@ -1,238 +1,182 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:010b06,40:0b3d2e,100:2ECC71&height=230&section=header&text=Wael%20Hammali&fontSize=58&fontColor=eafff2&animation=fadeIn&fontAlignY=34&desc=AI%20%C3%97%20Cybersecurity%20Engineer%20%20%E2%80%A2%20%20LLM%20Agents%20%20%E2%80%A2%20%20Computer%20Vision%20%20%E2%80%A2%20%20ENIT&descAlignY=54&descSize=17" width="100%" alt="Wael Hammali, AI x Cybersecurity Engineer"/>
+<a href="https://wael-hammali.vercel.app"><img src="assets/hero.svg" width="100%" alt="Hi, I'm Wael. Software Engineering and Research Master's student at ENIT. AI, Cybersecurity, Computer Vision."></a>
 
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=3000&pause=900&color=39FF14&center=true&vCenter=true&width=740&lines=Software+Engineer+%2B+Research+Master+%40+ENIT;Autonomous+Pentesting+with+LLM+Agents+%2B+LangGraph;RAG+Systems+%26+Computer+Vision+(YOLOv8);AI+%C3%97+Security+%C3%97+Communications">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=3000&pause=900&color=0B7A3E&center=true&vCenter=true&width=740&lines=Software+Engineer+%2B+Research+Master+%40+ENIT;Autonomous+Pentesting+with+LLM+Agents+%2B+LangGraph;RAG+Systems+%26+Computer+Vision+(YOLOv8);AI+%C3%97+Security+%C3%97+Communications" alt="Animated tagline: Software Engineer and Research Master at ENIT, LLM-agent pentesting, RAG and computer vision"/>
-</picture>
+<br>
 
-<br/><br/>
+<a href="https://wael-hammali.vercel.app"><img src="https://img.shields.io/badge/Portfolio-12304f?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
+<a href="https://wael-hammali.vercel.app/Resume.pdf"><img src="https://img.shields.io/badge/Resume-0b62a8?style=for-the-badge" alt="Resume"></a>
+<a href="https://www.linkedin.com/in/wael-hammali-993100360/"><img src="https://img.shields.io/badge/LinkedIn-0b62a8?style=for-the-badge" alt="LinkedIn"></a>
+<a href="mailto:wael.hammali@etudiant-enit.utm.tn"><img src="https://img.shields.io/badge/Email-0b62a8?style=for-the-badge" alt="Email"></a>
 
-<a href="https://wael-hammali.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
-<a href="https://www.linkedin.com/in/wael-hammali-993100360/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="https://wael-hammali.vercel.app/Resume.pdf"><img src="https://img.shields.io/badge/Resume-FF5722?style=for-the-badge&logo=readdotcv&logoColor=white" alt="Resume"/></a>
-<a href="mailto:wael.hammali@etudiant-enit.utm.tn"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:010b06,50:0b3d2e,100:2ECC71&height=4&section=header" width="100%" alt=""/>
+I build AI agents for security, computer vision systems and tools that turn network diagrams into cloud infrastructure.<br>
+<b>Open to research internships and graduate research collaborations</b>, including Mitacs-style programs.
 
 </div>
 
-> [!TIP]
-> **This README is the highlight reel.** For live project demos, case studies, certifications and full academic reports, visit my portfolio → **[wael-hammali.vercel.app](https://wael-hammali.vercel.app/)**
+<br>
 
-### 🔬 Research Focus
+<h3><img src="assets/h-research.svg" width="100%" alt="Research"></h3>
 
-I'm moving from applied engineering toward **research**, around one question:
+> **How can autonomous, multi-agent AI be applied to security and communication systems that work reliably in the real world?**
 
-> **How can autonomous, multi-agent AI (LLM reasoning, RAG, computer vision) be applied to security and communication systems that operate reliably in the real world?**
+- **Security:** LangGraph agents that plan, validate and rank findings with a persistent memory, the reasoning behind IntelForge and VoidHawk
+- **Communication systems:** RF and antennas, wireless communications, IoT and signal processing in the SYSCOM research master's
+- **Computer vision:** I led the jersey number recognition module for augmented reality in soccer at TAIS NextGen (SympactAI, second edition)
+- **Network to cloud:** a multimodal pipeline from network diagrams to Terraform and Ansible, at the RISC Lab, ENIT
 
-- **Security** — the reasoning layer behind IntelForge / VoidHawk: LangGraph-orchestrated agents that plan, validate and rank findings with persistent (RAG) memory instead of single-shot prompting.
-- **Communication & networked systems** — SYSCOM coursework in RF/antenna systems, wireless communications, IoT and signal processing, with AI/ML as the connecting layer.
-- **Applied computer vision** — in **SympactAI (2nd Edition)** at TAIS NextGen, I led a jersey-number recognition module (Real-ESRGAN + ViTPose + PARSeq) for AR sports analytics.
-- **Network-to-Cloud translation** — multimodal AI pipeline turning network diagrams into deployable Terraform & Ansible IaC, at **RISC Lab, ENIT**.
+**Publication:** *Multimodal AI Approach to Converting Network Diagrams into Cloud Infrastructure*, co-author, accepted at **IEEE AIDIST 2026**.
 
-🌍 **Open to research internships and graduate research collaborations** (Mitacs-style programs included), especially at the intersection of AI/ML, autonomous agents, and security or communication systems.
+**Working on now:** federated learning and autonomous systems, better retrieval for Network-to-Cloud, and DarkIntel as one end-to-end security testing pipeline.
 
-`AI / ML for Security` · `Multi-Agent LLM Systems` · `RAG & Long-Term Memory` · `Computer Vision` · `Wireless & Communication Systems` · `IoT · Signal Processing`
+<br>
 
----
-
-### 📰 Publications
-
-| Year | Title | Venue |
-|------|-------|-------|
-| **2026** | Multimodal AI Approach to Converting Network Diagrams into Cloud Infrastructure *(co-authored)* | **IEEE AIDIST 2026** (accepted) |
-
----
-
-### 🧠 About Me
-
-- 🎓 **B.Eng. in Software Engineering** @ **ENIT** (2024–2027) — AI, Computer Vision & Cybersecurity
-- 🔬 **Research Master in Communication Systems (SYSCOM)** @ **ENIT** (2026–present) — AI/ML for communications, networks & signal processing
-- 🛡️ **Offensive security** — autonomous, LLM-driven penetration-testing frameworks (OSINT → recon → exploit intelligence)
-- 🤖 **Applied AI** — fine-tuned YOLOv8, RAG pipelines, multi-agent orchestration with **LangGraph**
-- 🏴 CTF & **HackTheBox** player · member of **Securinets ENIT** · 📍 Tunis, Tunisia
-
----
-
-### 🚀 Featured Projects
+<h3><img src="assets/h-projects.svg" width="100%" alt="Featured projects"></h3>
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-**[🛡️ IntelForge](https://github.com/WaelHammali/IntelForge)**
+<a href="https://github.com/WaelHammali/VoidHawk"><img src="assets/p-voidhawk.svg" width="100%" alt="VoidHawk"></a>
 
-Autonomous pentest & recon framework: passive OSINT + Nmap TCP/UDP recon, condensed by a **LangGraph** pipeline of LLM agents (Cleaner → Analyst → Researcher → Synthesis) into a structured exploit-intelligence report.
-`Python · LangGraph · Groq · DeepSeek R1`
-
-</td>
-<td width="50%" valign="top">
-
-**[☁️ RAG Net-to-Cloud Automation](https://github.com/WaelHammali/Advanced-RAG-For-Net_To_Cloud-Translation)**
-
-Reads network architecture diagrams with **YOLOv8** + **RAG** and auto-generates production-ready **Terraform & Ansible** IaC. Co-authored paper accepted at **IEEE AIDIST 2026**.
-`Python · YOLOv8 · RAG · Terraform · Ansible`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-**[🕶️ VoidHawk](https://github.com/WaelHammali/VoidHawk)**
-
-6-agent **LangGraph** state machine (Planner · Worker · Cleaner · Analyst · Logic · Validator) with **RAG memory** (ChromaDB), producing **CVSS-scored** reports in PDF / HTML / Markdown. Chained into **[DarkIntel](https://github.com/WaelHammali/DarkIntel)**.
-`Python · LangGraph · Groq · ChromaDB`
+<b><a href="https://github.com/WaelHammali/VoidHawk">VoidHawk</a></b><br>
+Six LangGraph agents with shared RAG memory find, check and rank vulnerabilities, then write CVSS-scored reports. Chained with IntelForge in <a href="https://github.com/WaelHammali/DarkIntel">DarkIntel</a>.<br><br>
+<code>Python · LangGraph · Groq · ChromaDB</code>
 
 </td>
 <td width="50%" valign="top">
 
-**[⚽ Jersey Number Recognition](https://github.com/WaelHammali/Jersey-number-pipeline-extension)**
+<a href="https://github.com/WaelHammali/IntelForge"><img src="assets/p-intelforge.svg" width="100%" alt="IntelForge"></a>
 
-**Real-ESRGAN** super-resolution + pose estimation to read jersey numbers in low-res, motion-blurred soccer footage. Improves SoccerNet tracklet accuracy from 89.63% → 94.07%. *(SympactAI, TAIS NextGen)*
-`PyTorch · Real-ESRGAN · ViTPose · PARSeq`
+<b><a href="https://github.com/WaelHammali/IntelForge">IntelForge</a></b><br>
+Automated reconnaissance: passive OSINT and Nmap scans, turned by a chain of LLM agents into a structured intelligence report.<br><br>
+<code>Python · LangGraph · Groq · DeepSeek R1</code>
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-**[🧠 EEG Absence Detector](https://github.com/WaelHammali/EGG-Absence-Detector)**
+<a href="https://github.com/WaelHammali/Advanced-RAG-System-translation-from-TopoTocloud"><img src="assets/p-cloud.svg" width="100%" alt="Network-to-Cloud Translation"></a>
 
-Detects epileptic absence seizures from multichannel EEG using signal processing and ML classification, with interpretable outputs.
-`Python · Scikit-learn · Signal Processing · Dash`
+<b><a href="https://github.com/WaelHammali/Advanced-RAG-System-translation-from-TopoTocloud">Network-to-Cloud Translation</a></b><br>
+Reads a network diagram with YOLOv8, then uses RAG to generate Terraform and Ansible. The related paper was accepted at IEEE AIDIST 2026.<br><br>
+<code>Python · YOLOv8 · RAG · Terraform · Ansible</code>
 
 </td>
 <td width="50%" valign="top">
 
-**[✈️ Aerial Object Detection](https://github.com/WaelHammali/Aerial-object-detection)**
+<a href="https://github.com/WaelHammali/Medical-Federated-Learning-Quality-Control"><img src="assets/p-federated.svg" width="100%" alt="Medical Federated Learning"></a>
 
-Dual-model **YOLOv8** pipeline for severely imbalanced aerial imagery (trees vs. cars & buildings) behind a Gradio interface.
-`Python · YOLOv8 · OpenCV · Roboflow`
+<b><a href="https://github.com/WaelHammali/Medical-Federated-Learning-Quality-Control">Medical Federated Learning</a></b><br>
+Finds hospitals with bad data without seeing their patients. It caught all 9 faulty hospitals over three simulated runs.<br><br>
+<code>Python · PyTorch · Federated Learning</code>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://github.com/WaelHammali/EEG-Absence-Detector"><img src="assets/p-eeg.svg" width="100%" alt="EEG Absence Detector"></a>
+
+<b><a href="https://github.com/WaelHammali/EEG-Absence-Detector">EEG Absence Detector</a></b><br>
+Detects absence seizures in multichannel EEG with signal processing and machine learning, and shows the results in a dashboard.<br><br>
+<code>Python · Scikit-learn · SciPy · Dash</code>
+
+</td>
+<td width="50%" valign="top">
+
+<img src="assets/p-jersey.svg" width="100%" alt="Jersey Number Recognition">
+
+<b>Jersey Number Recognition</b><br>
+Super-resolution for blurred soccer footage. Raised SoccerNet tracklet accuracy from 89.63% to 94.07%. <em>SympactAI, TAIS NextGen. Private repository.</em><br><br>
+<code>PyTorch · Real-ESRGAN · ViTPose · PARSeq</code>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://github.com/WaelHammali/Aerial-object-detection"><img src="assets/p-aerial.svg" width="100%" alt="Aerial Object Detection"></a>
+
+<b><a href="https://github.com/WaelHammali/Aerial-object-detection">Aerial Object Detection</a></b><br>
+Two specialized YOLOv8 models detect trees, cars and buildings in very imbalanced aerial images, with a Gradio interface.<br><br>
+<code>Python · YOLOv8 · OpenCV · Roboflow</code>
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://github.com/WaelHammali/CrmApp"><img src="assets/p-crm.svg" width="100%" alt="CRM Microservices"></a>
+
+<b><a href="https://github.com/WaelHammali/CrmApp">CRM Microservices</a></b><br>
+A CRM split into four Dapr services on Kubernetes, each API with its own database, and only the web app open to the outside.<br><br>
+<code>C# · ASP.NET Core · Dapr · Kubernetes</code>
 
 </td>
 </tr>
 </table>
 
----
+<div align="center"><a href="https://wael-hammali.vercel.app/#projects"><b>See all projects on my portfolio →</b></a></div>
 
-### 🎯 Current Focus
+<br>
 
-| Track | Goal |
-|-------|------|
-| **Research Master (SYSCOM)** | AI/ML for communications, networks & signal processing; exploring federated learning & autonomous systems |
-| **Advanced RAG** | Extend the Net-to-Cloud pipeline with better retrieval, multimodal understanding and IaC accuracy |
-| **DarkIntel** | IntelForge (OSINT → recon) + VoidHawk (6-agent validation) as an end-to-end autonomous pentesting pipeline |
+<h3><img src="assets/h-stack.svg" width="100%" alt="Tech stack"></h3>
 
----
+**AI and machine learning**
 
-### 🛠️ Tech Stack
+<p><img src="https://img.shields.io/badge/LangGraph-0b62a8?style=flat-square" alt="LangGraph"> <img src="https://img.shields.io/badge/LangChain-0b62a8?style=flat-square" alt="LangChain"> <img src="https://img.shields.io/badge/RAG-0b62a8?style=flat-square" alt="RAG"> <img src="https://img.shields.io/badge/PyTorch-0b62a8?style=flat-square" alt="PyTorch"> <img src="https://img.shields.io/badge/YOLOv8-0b62a8?style=flat-square" alt="YOLOv8"> <img src="https://img.shields.io/badge/OpenCV-0b62a8?style=flat-square" alt="OpenCV"> <img src="https://img.shields.io/badge/ChromaDB-0b62a8?style=flat-square" alt="ChromaDB"> <img src="https://img.shields.io/badge/Sentence--Transformers-0b62a8?style=flat-square" alt="Sentence-Transformers"> <img src="https://img.shields.io/badge/Federated_Learning-0b62a8?style=flat-square" alt="Federated Learning"> <img src="https://img.shields.io/badge/Groq-0b62a8?style=flat-square" alt="Groq"> <img src="https://img.shields.io/badge/Ollama-0b62a8?style=flat-square" alt="Ollama"></p>
 
-**🤖 AI · LLM · ML**
-<p>
-<img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square" alt="LangGraph"/>
-<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square" alt="LangChain"/>
-<img src="https://img.shields.io/badge/Groq-F55036?style=flat-square" alt="Groq"/>
-<img src="https://img.shields.io/badge/Ollama-444444?style=flat-square" alt="Ollama"/>
-<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square" alt="PyTorch"/>
-<img src="https://img.shields.io/badge/YOLOv8-111F68?style=flat-square" alt="YOLOv8"/>
-<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square" alt="OpenCV"/>
-<img src="https://img.shields.io/badge/RAG-1a7f37?style=flat-square" alt="RAG"/>
-<img src="https://img.shields.io/badge/ChromaDB-B7791F?style=flat-square" alt="ChromaDB"/>
-<img src="https://img.shields.io/badge/Sentence--Transformers-1a7f37?style=flat-square" alt="Sentence-Transformers"/>
-<img src="https://img.shields.io/badge/Federated_Learning-1a7f37?style=flat-square" alt="Federated Learning"/>
-</p>
+**Security**
 
-**🛡️ Security**
-<p>
-<img src="https://img.shields.io/badge/Penetration_Testing-2596CD?style=flat-square" alt="Penetration Testing"/>
-<img src="https://img.shields.io/badge/OSINT-2596CD?style=flat-square" alt="OSINT"/>
-<img src="https://img.shields.io/badge/Metasploit-2596CD?style=flat-square" alt="Metasploit"/>
-<img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=flat-square" alt="Burp Suite"/>
-<img src="https://img.shields.io/badge/Wireshark-1679A7?style=flat-square" alt="Wireshark"/>
-<img src="https://img.shields.io/badge/Nmap-4682B4?style=flat-square" alt="Nmap"/>
-</p>
+<p><img src="https://img.shields.io/badge/Penetration_Testing-12304f?style=flat-square" alt="Penetration Testing"> <img src="https://img.shields.io/badge/OSINT-12304f?style=flat-square" alt="OSINT"> <img src="https://img.shields.io/badge/Metasploit-12304f?style=flat-square" alt="Metasploit"> <img src="https://img.shields.io/badge/Burp_Suite-12304f?style=flat-square" alt="Burp Suite"> <img src="https://img.shields.io/badge/Wireshark-12304f?style=flat-square" alt="Wireshark"> <img src="https://img.shields.io/badge/Nmap-12304f?style=flat-square" alt="Nmap"></p>
 
-**⚙️ Automation · Cloud · Infrastructure**
-<p>
-<img src="https://img.shields.io/badge/Terraform-7B42BC?style=flat-square" alt="Terraform"/>
-<img src="https://img.shields.io/badge/Ansible-EE0000?style=flat-square" alt="Ansible"/>
-<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square" alt="Docker"/>
-<img src="https://img.shields.io/badge/AWS-FF9900?style=flat-square" alt="AWS"/>
-<img src="https://img.shields.io/badge/Linux-444444?style=flat-square" alt="Linux"/>
-<img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square" alt="Bash"/>
-</p>
+**Cloud and automation**
 
-**💻 Development & Data**
-<p>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square" alt="Python"/>
-<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square" alt="Node.js"/>
-<img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square" alt="SQL"/>
-<img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square" alt="MongoDB"/>
-<img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square" alt="SQLite"/>
-<img src="https://img.shields.io/badge/Git-F05032?style=flat-square" alt="Git"/>
-</p>
+<p><img src="https://img.shields.io/badge/AWS-1d78c1?style=flat-square" alt="AWS"> <img src="https://img.shields.io/badge/Terraform-1d78c1?style=flat-square" alt="Terraform"> <img src="https://img.shields.io/badge/Ansible-1d78c1?style=flat-square" alt="Ansible"> <img src="https://img.shields.io/badge/Docker-1d78c1?style=flat-square" alt="Docker"> <img src="https://img.shields.io/badge/Kubernetes-1d78c1?style=flat-square" alt="Kubernetes"> <img src="https://img.shields.io/badge/Linux-1d78c1?style=flat-square" alt="Linux"> <img src="https://img.shields.io/badge/Bash-1d78c1?style=flat-square" alt="Bash"></p>
 
----
+**Development and data**
 
-### 💼 Experience
+<p><img src="https://img.shields.io/badge/Python-3b6a94?style=flat-square" alt="Python"> <img src="https://img.shields.io/badge/C%23-3b6a94?style=flat-square" alt="C#"> <img src="https://img.shields.io/badge/Node.js-3b6a94?style=flat-square" alt="Node.js"> <img src="https://img.shields.io/badge/SQL-3b6a94?style=flat-square" alt="SQL"> <img src="https://img.shields.io/badge/MongoDB-3b6a94?style=flat-square" alt="MongoDB"> <img src="https://img.shields.io/badge/SQLite-3b6a94?style=flat-square" alt="SQLite"> <img src="https://img.shields.io/badge/Git-3b6a94?style=flat-square" alt="Git"></p>
+
+<br>
+
+<h3><img src="assets/h-experience.svg" width="100%" alt="Experience"></h3>
 
 | When | Role | Where |
-|------|------|-------|
-| **Jun–Aug 2026** | Research Project — Camera Calibration & Jersey Number Recognition for AR Soccer Analytics *(SympactAI 2nd Ed.)* | **TAIS NextGen** |
-| **Jun–Jul 2026** | AI & Cybersecurity Intern — built DarkIntel: end-to-end autonomous pentesting pipeline (IntelForge + VoidHawk) | **Keystone Groupe** |
-| **2025–2026** | Research Project — Multimodal AI for Network-to-Cloud IaC translation | **RISC Lab, ENIT** |
-| **Jul–Aug 2025** | Network & Security Infrastructure Intern — audited cabling, switches, firewalls & servers at Enfidha-Hammamet airport | **TAV Airports** |
+|:--|:--|:--|
+| Jun – Aug 2026 | **Research project:** camera calibration and jersey number recognition for AR soccer analytics | TAIS NextGen, SympactAI |
+| Jun – Jul 2026 | **AI and Cybersecurity Intern:** built DarkIntel, an end-to-end AI security testing pipeline | Keystone Groupe |
+| 2025 – 2026 | **Research project:** multimodal AI for network-to-cloud translation | RISC Lab, ENIT |
+| Jul – Aug 2025 | **Network and Security Infrastructure Intern:** audited cabling, switches, firewalls and servers at Enfidha-Hammamet airport | TAV Airports |
 
----
+<br>
 
-### 📜 Certifications
+<h3><img src="assets/h-certifications.svg" width="100%" alt="Certifications"></h3>
 
-<p>
-<img src="https://img.shields.io/badge/CAPT-Certified_Associate_Penetration_Tester_(Hackviser)-1a7f37?style=flat-square" alt="CAPT, Hackviser"/>
-<img src="https://img.shields.io/badge/CCNA-Introduction_to_Networks-1BA0D7?style=flat-square" alt="CCNA Introduction to Networks"/>
-<img src="https://img.shields.io/badge/CCNA-Switching,_Routing_&_Wireless_Essentials-1BA0D7?style=flat-square" alt="CCNA Switching, Routing and Wireless Essentials"/>
-</p>
+| Certification | From |
+|:--|:--|
+| [Building Agentic AI Applications with Large Language Models](https://learn.nvidia.com/certificates?id=OvaJO53uR9ey1VTlI_7ruw) | NVIDIA |
+| [Building RAG Agents with LLMs](https://learn.nvidia.com/certificates?id=g_v0-QcfQ-GQUTLHpJj2Vg) | NVIDIA |
+| [Certified Associate Penetration Tester (CAPT)](https://wael-hammali.vercel.app/certificates/cert-capt.pdf) | Hackviser |
+| [CCNA: Switching, Routing, and Wireless Essentials](https://wael-hammali.vercel.app/#certifications) | Cisco Networking Academy |
+| [CCNA: Introduction to Networks](https://wael-hammali.vercel.app/certificates/cert-ccna-intro-to-networks.pdf) | Cisco Networking Academy |
 
-### 🤝 Community @ ENIT
+<br>
 
-- 🏴 **Securinets** — Cybersecurity Club · CTF competitions & security workshops
-- 💻 **G2FOSS** — Golden Member & Event Organizer · ran the *League of Coders* competitive-programming event
-- 🤖 **FabLab** — Organizing Member · co-organized the *Aero-Fab* robotics competition
-- 🏆 **Injaz El Arab** — Competition participant (2025)
+<h3><img src="assets/h-community.svg" width="100%" alt="Education and community"></h3>
 
-🌍 **Languages:** `Arabic — Native` · `French — B2` · `English — B2`
+- **Research Master's in Communication Systems (SYSCOM)**, ENIT, 2026 to present
+- **Engineering degree in Software Engineering**, ENIT, 2024 to 2027
+- **Securinets ENIT:** cybersecurity club, CTF competitions and workshops, and HackTheBox player
+- **G2FOSS:** Golden Member and event organizer of the *League of Coders* programming competition
+- **FabLab ENIT:** organizing member, co-organized the *Aero-Fab* robotics competition
+- **Injaz El Arab:** competition participant, 2025
+- **Languages:** Arabic (native), French (B2), English (B2)
 
----
+<br>
 
-### 📊 Activity
+<img src="profile-3d-contrib/profile-light-blue.svg" width="100%" alt="3D graph of my GitHub contributions">
 
-<p align="center">
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/WaelHammali/WaelHammali/main/profile-3d-contrib/profile-night-green.svg">
-<img src="https://raw.githubusercontent.com/WaelHammali/WaelHammali/main/profile-3d-contrib/profile-green.svg" width="100%" alt="3D isometric GitHub contribution graph"/>
-</picture>
-</p>
+<br><br>
 
-<p align="center">
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=WaelHammali&show_icons=true&theme=merko&hide_border=true&count_private=true&include_all_commits=true&bg_color=0A0F0B&title_color=2ECC71&icon_color=2ECC71&text_color=B7D364">
-<img src="https://github-readme-stats.vercel.app/api?username=WaelHammali&show_icons=true&theme=default&hide_border=false&count_private=true&include_all_commits=true&bg_color=ffffff&title_color=1a7f37&icon_color=1a7f37&text_color=24292f&border_color=d0d7de" height="165" alt="GitHub stats"/>
-</picture>
-</p>
-
----
-
-<div align="center">
-
-**[→ wael-hammali.vercel.app](https://wael-hammali.vercel.app/)**
-Live demos · Case studies · Certifications · Academic reports · Contact
-
-<em>Open to AI, Cloud, Cybersecurity & research internships and collaborations 🚀</em>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2ECC71,100:0f2027&height=100&section=footer" width="100%" alt=""/>
-
-</div>
+<a href="https://wael-hammali.vercel.app"><img src="assets/footer.svg" width="100%" alt="From Tunisia to the world. Visit wael-hammali.vercel.app"></a>

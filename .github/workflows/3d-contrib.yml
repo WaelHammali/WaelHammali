@@ -21,6 +21,7 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: WaelHammali
+          SETTING_JSON: ./profile-3d-contrib/settings.json
 
       - uses: stefanzweifel/git-auto-commit-action@v5
         with:

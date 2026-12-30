@@ -1,0 +1,16 @@
+{
+  "type": "normal",
+  "fileName": "profile-light-blue.svg",
+  "backgroundColor": "#eef5fc",
+  "foregroundColor": "#0f2136",
+  "strongColor": "#0b62a8",
+  "weakColor": "gray",
+  "radarColor": "#1d78c1",
+  "contribColors": [
+    "#dfe9f3",
+    "#a9cdee",
+    "#5fa5de",
+    "#1d78c1",
+    "#12304f"
+  ]
+}
