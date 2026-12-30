@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://wael-hammali.vercel.app"><img src="assets/hero.svg" width="100%" alt="Hi, I'm Wael. Software Engineering and Research Master's student at ENIT. AI, Cybersecurity, Computer Vision."></a>
+<picture><source media="(max-width: 600px)" srcset="assets/hero-phone.svg"><img src="assets/hero.svg" width="100%" alt="Wael Hammali. Software engineering student at ENIT. AI agents, cybersecurity and computer vision. Open to research internships."></picture>
 
 <br>
 
@@ -21,7 +21,6 @@ I build AI agents for security, computer vision systems and tools that turn netw
 > **How can autonomous, multi-agent AI be applied to security and communication systems that work reliably in the real world?**
 
 - **Security:** LangGraph agents that plan, validate and rank findings with a persistent memory, the reasoning behind IntelForge and VoidHawk
-- **Communication systems:** RF and antennas, wireless communications, IoT and signal processing in the SYSCOM research master's
 - **Computer vision:** I led the jersey number recognition module for augmented reality in soccer at TAIS NextGen (SympactAI, second edition)
 - **Network to cloud:** a multimodal pipeline from network diagrams to Terraform and Ansible, at the RISC Lab, ENIT
 
@@ -31,7 +30,13 @@ I build AI agents for security, computer vision systems and tools that turn netw
 
 <br>
 
-<h3><img src="assets/h-projects.svg" width="100%" alt="Featured projects"></h3>
+<h3><img src="assets/h-stack.svg" width="100%" alt="Skills"></h3>
+
+<picture><source media="(max-width: 600px)" srcset="assets/skills-phone.svg"><img src="assets/skills.svg" width="100%" alt="AI and machine learning: LangGraph, LangChain, RAG, PyTorch, YOLOv8, OpenCV, ChromaDB, Sentence-Transformers, Federated Learning, Groq, Ollama. Security: Penetration Testing, OSINT, Metasploit, Burp Suite, Wireshark, Nmap. Cloud and automation: AWS, Terraform, Ansible, Docker, Kubernetes, Linux, Bash. Development and data: Python, C#, Node.js, SQL, MongoDB, SQLite, Git."></picture>
+
+<br>
+
+<h3><img src="assets/h-projects.svg" width="100%" alt="Selected work"></h3>
 
 <table>
 <tr>
@@ -120,26 +125,6 @@ A CRM split into four Dapr services on Kubernetes, each API with its own databas
 
 <br>
 
-<h3><img src="assets/h-stack.svg" width="100%" alt="Tech stack"></h3>
-
-**AI and machine learning**
-
-<p><img src="https://img.shields.io/badge/LangGraph-0b62a8?style=flat-square" alt="LangGraph"> <img src="https://img.shields.io/badge/LangChain-0b62a8?style=flat-square" alt="LangChain"> <img src="https://img.shields.io/badge/RAG-0b62a8?style=flat-square" alt="RAG"> <img src="https://img.shields.io/badge/PyTorch-0b62a8?style=flat-square" alt="PyTorch"> <img src="https://img.shields.io/badge/YOLOv8-0b62a8?style=flat-square" alt="YOLOv8"> <img src="https://img.shields.io/badge/OpenCV-0b62a8?style=flat-square" alt="OpenCV"> <img src="https://img.shields.io/badge/ChromaDB-0b62a8?style=flat-square" alt="ChromaDB"> <img src="https://img.shields.io/badge/Sentence--Transformers-0b62a8?style=flat-square" alt="Sentence-Transformers"> <img src="https://img.shields.io/badge/Federated_Learning-0b62a8?style=flat-square" alt="Federated Learning"> <img src="https://img.shields.io/badge/Groq-0b62a8?style=flat-square" alt="Groq"> <img src="https://img.shields.io/badge/Ollama-0b62a8?style=flat-square" alt="Ollama"></p>
-
-**Security**
-
-<p><img src="https://img.shields.io/badge/Penetration_Testing-12304f?style=flat-square" alt="Penetration Testing"> <img src="https://img.shields.io/badge/OSINT-12304f?style=flat-square" alt="OSINT"> <img src="https://img.shields.io/badge/Metasploit-12304f?style=flat-square" alt="Metasploit"> <img src="https://img.shields.io/badge/Burp_Suite-12304f?style=flat-square" alt="Burp Suite"> <img src="https://img.shields.io/badge/Wireshark-12304f?style=flat-square" alt="Wireshark"> <img src="https://img.shields.io/badge/Nmap-12304f?style=flat-square" alt="Nmap"></p>
-
-**Cloud and automation**
-
-<p><img src="https://img.shields.io/badge/AWS-1d78c1?style=flat-square" alt="AWS"> <img src="https://img.shields.io/badge/Terraform-1d78c1?style=flat-square" alt="Terraform"> <img src="https://img.shields.io/badge/Ansible-1d78c1?style=flat-square" alt="Ansible"> <img src="https://img.shields.io/badge/Docker-1d78c1?style=flat-square" alt="Docker"> <img src="https://img.shields.io/badge/Kubernetes-1d78c1?style=flat-square" alt="Kubernetes"> <img src="https://img.shields.io/badge/Linux-1d78c1?style=flat-square" alt="Linux"> <img src="https://img.shields.io/badge/Bash-1d78c1?style=flat-square" alt="Bash"></p>
-
-**Development and data**
-
-<p><img src="https://img.shields.io/badge/Python-3b6a94?style=flat-square" alt="Python"> <img src="https://img.shields.io/badge/C%23-3b6a94?style=flat-square" alt="C#"> <img src="https://img.shields.io/badge/Node.js-3b6a94?style=flat-square" alt="Node.js"> <img src="https://img.shields.io/badge/SQL-3b6a94?style=flat-square" alt="SQL"> <img src="https://img.shields.io/badge/MongoDB-3b6a94?style=flat-square" alt="MongoDB"> <img src="https://img.shields.io/badge/SQLite-3b6a94?style=flat-square" alt="SQLite"> <img src="https://img.shields.io/badge/Git-3b6a94?style=flat-square" alt="Git"></p>
-
-<br>
-
 <h3><img src="assets/h-experience.svg" width="100%" alt="Experience"></h3>
 
 | When | Role | Where |
@@ -165,7 +150,6 @@ A CRM split into four Dapr services on Kubernetes, each API with its own databas
 
 <h3><img src="assets/h-community.svg" width="100%" alt="Education and community"></h3>
 
-- **Research Master's in Communication Systems (SYSCOM)**, ENIT, 2026 to present
 - **Engineering degree in Software Engineering**, ENIT, 2024 to 2027
 - **Securinets ENIT:** cybersecurity club, CTF competitions and workshops, and HackTheBox player
 - **G2FOSS:** Golden Member and event organizer of the *League of Coders* programming competition
