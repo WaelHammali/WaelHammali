@@ -157,12 +157,13 @@ A CRM split into four Dapr services on Kubernetes, each API with its own databas
 <h3><img src="assets/h-community.svg" width="100%" alt="Education and community"></h3>
 
 - **Engineering degree in Software Engineering**, ENIT, 2024 to 2027 (expected)
-- **Preparatory cycle in Physics and Technology**, IPEIM Monastir, 2021 to 2023, High Honors, national rank 78
+- **Preparatory cycle in Physics and Technology**, IPEIM Monastir, 2022 to 2024, national rank 78
 - **CyberHorizon hackathon:** winning team, Securinets FST, 2025
 - **Securinets ENIT:** cybersecurity club, CTF competitions and workshops, and HackTheBox player
 - **G2FOSS:** Golden Member and event organizer of the *League of Coders* programming competition
 - **FabLab ENIT:** organizing member, co-organized the *Aero-Fab* robotics competition
 - **Injaz El Arab:** competition participant, 2025
+- **Sport:** member of the ENIT basketball team
 - **Languages:** Arabic (native), French (B2), English (B2)
 
 <br>
